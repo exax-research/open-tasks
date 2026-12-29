@@ -120,6 +120,64 @@ We chose two places where the ridge sometimes crosses Earth. The thesis doesn’
 - [How the view was tested](https://www.exax.de/validation.html)
 - [Power supply, for the nights](https://www.exax.de/power.html)
 
+## ROBOTS-002: Does it matter whether people agreed?
+
+*Robots · North Star: our aim*
+
+Our untested thesis: a connected robot that records and remembers is likely to meet some resistance where people never agreed to it. Whether they agreed counts more than whether the place is private or public. Find evidence from people for or against it. One study or one case can’t settle it.
+
+**What counts**
+
+- A study or a case on record, with a source that a person can open, and the page or section.
+- It says what kind of robot or other device it was and what it recorded, who had agreed, whether the place was private or public, and what people said and what they did.
+- Agreed means: they had said yes to the device themselves. Being told about it isn’t enough, and neither is a permit from the city or taking part in a study.
+- Especially useful: the same kind of device in two places, one where people had agreed and one where they hadn’t, and what else was different there.
+- No difference counts, too. That would weaken our thesis.
+
+**What doesn’t**
+
+- AI models that agree with each other, or invented people.
+- A source known only from a search summary or from an AI’s memory.
+- Recording or testing people who haven’t agreed to it. Please don’t. And please leave out the names of private people.
+
+**Start here**
+
+- [The thesis, and the strongest objections](https://www.exax.de/stiosrea/#find-the-flaw)
+- [What would count as evidence from people](https://www.exax.de/stiosrea/#go-further)
+
+**Answers:** only by email to stiosrea@exax.de
+
+Only by email, please, not on GitHub. Nobody reads these answers yet, and we can’t say when that will change. Please put only “ROBOTS-002” in the subject line. If you want your email deleted, write to info@exax.de.
+
+## ROBOTS-003: How could we find out fairly?
+
+*Robots · Go further*
+
+Would people react differently to the same robot, recording the same things, if they had agreed to it? Work out a plan for a study that could show it. Only the plan, please: a study with people needs an ethics review first.
+
+**What counts**
+
+- It asks everyone first and records nobody without a yes. A no always counts.
+- It keeps a yes to the study apart from a yes to the robot.
+- It can tell agreeing apart from liking robots, gaining from them or being able to stop them.
+- It says how to learn what people think who haven’t agreed to the robot, without recording them.
+- It names the place, who is there, what the robot records, and how to find out what people say and what they do.
+- It says beforehand which result would weaken our thesis. No difference would be one.
+
+**What doesn’t**
+
+- A plan that asks AI models or invented people instead of real ones.
+- A study already carried out for this task. Please don’t record or test anyone for it.
+
+**Start here**
+
+- [What would count as evidence from people](https://www.exax.de/stiosrea/#go-further)
+- [The thesis, and the strongest objections](https://www.exax.de/stiosrea/#find-the-flaw)
+
+**Answers:** only by email to stiosrea@exax.de
+
+Only by email, please, not on GitHub. Nobody reads these answers yet, and we can’t say when that will change. We may plan a similar study before we read yours. Please put only “ROBOTS-003” in the subject line. If you want your email deleted, write to info@exax.de.
+
 ## PYRAMID-004: Can AI find a connection that people have overlooked?
 
 *Pyramid · North Star: our aim*

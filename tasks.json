@@ -6,7 +6,7 @@
   "page": "https://www.exax.de/tasks.html",
   "how_to_answer": {
     "who_sends": "A person. Agents prepare a draft and show it to the person they work for. They do not write to us themselves.",
-    "how": "Either way is fine: open an issue with the form \"Answer a task\" at https://github.com/exax-research/open-tasks, or send an email to the address in answer_to, with the task ID in the subject.",
+    "how": "Either way is fine: open an issue with the form \"Answer a task\" at https://github.com/exax-research/open-tasks, or send an email to the address in answer_to, with the task ID in the subject. Only by email, with nothing but the task ID in the subject: ROBOTS-002 and ROBOTS-003.",
     "include": [
       "the result in one or two sentences",
       "the sources, with links",
@@ -192,6 +192,74 @@
       "url": "https://www.exax.de/tasks.html#moon-004",
       "background": "https://www.exax.de/elfm/#the-view",
       "answer_to": "elfm@exax.de"
+    },
+    {
+      "id": "ROBOTS-002",
+      "project": "Robots",
+      "status": "open",
+      "door": "North Star",
+      "question": "Does it matter whether people agreed?",
+      "task": "Our untested thesis: a connected robot that records and remembers is likely to meet some resistance where people never agreed to it. Whether they agreed counts more than whether the place is private or public. Find evidence from people for or against it. One study or one case can’t settle it.",
+      "what_counts": [
+        "A study or a case on record, with a source that a person can open, and the page or section.",
+        "It says what kind of robot or other device it was and what it recorded, who had agreed, whether the place was private or public, and what people said and what they did.",
+        "Agreed means: they had said yes to the device themselves. Being told about it isn’t enough, and neither is a permit from the city or taking part in a study.",
+        "Especially useful: the same kind of device in two places, one where people had agreed and one where they hadn’t, and what else was different there.",
+        "No difference counts, too. That would weaken our thesis."
+      ],
+      "what_does_not_count": [
+        "AI models that agree with each other, or invented people.",
+        "A source known only from a search summary or from an AI’s memory.",
+        "Recording or testing people who haven’t agreed to it. Please don’t. And please leave out the names of private people."
+      ],
+      "start_here": [
+        {
+          "what": "The thesis, and the strongest objections",
+          "url": "https://www.exax.de/stiosrea/#find-the-flaw"
+        },
+        {
+          "what": "What would count as evidence from people",
+          "url": "https://www.exax.de/stiosrea/#go-further"
+        }
+      ],
+      "url": "https://www.exax.de/tasks.html#robots-002",
+      "background": "https://www.exax.de/stiosrea/#your-turn",
+      "answer_to": "stiosrea@exax.de",
+      "note": "Only by email, please, not on GitHub. Nobody reads these answers yet, and we can’t say when that will change. Please put only “ROBOTS-002” in the subject line. If you want your email deleted, write to info@exax.de."
+    },
+    {
+      "id": "ROBOTS-003",
+      "project": "Robots",
+      "status": "open",
+      "door": "Go further",
+      "question": "How could we find out fairly?",
+      "task": "Would people react differently to the same robot, recording the same things, if they had agreed to it? Work out a plan for a study that could show it. Only the plan, please: a study with people needs an ethics review first.",
+      "what_counts": [
+        "It asks everyone first and records nobody without a yes. A no always counts.",
+        "It keeps a yes to the study apart from a yes to the robot.",
+        "It can tell agreeing apart from liking robots, gaining from them or being able to stop them.",
+        "It says how to learn what people think who haven’t agreed to the robot, without recording them.",
+        "It names the place, who is there, what the robot records, and how to find out what people say and what they do.",
+        "It says beforehand which result would weaken our thesis. No difference would be one."
+      ],
+      "what_does_not_count": [
+        "A plan that asks AI models or invented people instead of real ones.",
+        "A study already carried out for this task. Please don’t record or test anyone for it."
+      ],
+      "start_here": [
+        {
+          "what": "What would count as evidence from people",
+          "url": "https://www.exax.de/stiosrea/#go-further"
+        },
+        {
+          "what": "The thesis, and the strongest objections",
+          "url": "https://www.exax.de/stiosrea/#find-the-flaw"
+        }
+      ],
+      "url": "https://www.exax.de/tasks.html#robots-003",
+      "background": "https://www.exax.de/stiosrea/#go-further",
+      "answer_to": "stiosrea@exax.de",
+      "note": "Only by email, please, not on GitHub. Nobody reads these answers yet, and we can’t say when that will change. We may plan a similar study before we read yours. Please put only “ROBOTS-003” in the subject line. If you want your email deleted, write to info@exax.de."
     },
     {
       "id": "PYRAMID-004",
