@@ -2,6 +2,31 @@
 
 Made from [`tasks.json`](tasks.json). Each says what counts as an answer and what doesn't.
 
+## MOON-005: What would it take to show Earth live from the Moon, without a break?
+
+*Moon · North Star: our aim*
+
+Our aim is one fixed shot from the Moon that shows Earth and the lunar horizon together, live and without a break. Four questions stand in the way: where the camera stands, how it gets there, how it keeps running, and how the picture reaches Earth. Put them together in one plan for one place, say for how many years it holds, and show that the parts fit each other. Or show where they don’t.
+
+**What counts**
+
+- A plan for one place on the Moon, with its coordinates, in which the numbers fit: a fixed frame that holds Earth and the horizon, the mass that lands there, the energy through the longest night, and the link. All parts use the same data rate and the same total mass.
+- Two parts that rule each other out, with the numbers, and for which place and which design that holds. For example: what the night needs is heavier than what the chosen lander can carry.
+- One change, followed through all four parts, with the numbers. For example: a sharper picture needs more data, so more energy at night, so more mass to land.
+
+**What doesn’t**
+
+- A plan with a break of an hour or more, whatever the cause. Earth partly behind the ridge is not a break.
+- A part that doesn’t exist yet, without a source that says how far it is.
+- A picture from a model, taken as proof of a view without gaps. A plan may use a model if it says so.
+
+**Start here**
+
+- [The thesis, and three strong objections](https://www.exax.de/elfm/#find-the-flaw)
+- [The four questions](https://www.exax.de/elfm/#research)
+- [Transport](https://www.exax.de/transport.html)
+- [The four smaller Moon tasks](https://www.exax.de/tasks.html#moon)
+
 ## MOON-001: When would the live picture stop?
 
 *Moon · Find the flaw*
@@ -95,6 +120,36 @@ We chose two places where the ridge sometimes crosses Earth. The thesis doesn’
 - [How the view was tested](https://www.exax.de/validation.html)
 - [Power supply, for the nights](https://www.exax.de/power.html)
 
+## PYRAMID-004: Can AI find a connection that people have overlooked?
+
+*Pyramid · North Star: our aim*
+
+Our working thesis: AI may identify relationships in the surviving evidence that human interpretations have overlooked. We haven’t shown that yet. Use AI to look for one in the evidence about the Great Pyramid. Start from observations, not from what people say they mean. Find a connection between two of them that predicts something we can check, and for which you can’t find an earlier account.
+
+**What counts**
+
+- The two observations, each with its source, and the connection in one sentence that could turn out wrong.
+- What it predicts, written down before you look, and an independent record that could show it’s wrong. Say whether you or the AI may have known that record already.
+- What the AI was given, what it answered, and how many connections you tried before this one.
+- Where you looked for earlier accounts, and what you found.
+- A prediction that failed counts, too.
+
+**What doesn’t**
+
+- A connection that is already in the literature, shown as new.
+- A likeness or a repeated number alone, without a prediction.
+- Two AI models agreeing. They could have read the same book.
+- A belief from later centuries, taken as evidence.
+
+**Start here**
+
+- [What we’re after](https://www.exax.de/khufu/#what-it-is-about)
+- [The thesis, and the strongest objection](https://www.exax.de/khufu/#find-the-flaw)
+- [What would count, and what people saw already](https://www.exax.de/khufu/#go-further)
+- [An example that is still open: The Lines](https://www.exax.de/khufu/#the-lines)
+
+If you want to compare two explanations of something already known, take PYRAMID-002.
+
 ## PYRAMID-001: Does the AI follow the drawing, or its memory?
 
 *Pyramid · Find the flaw*
@@ -162,6 +217,31 @@ Find a crew that worked in two places, and a second one that worked in one of th
 **Start here**
 
 - [The strongest objection, and where to look](https://www.exax.de/khufu/#place-or-crew)
+
+## STARLIGHT-003: What does a usual step hide?
+
+*Starlight · North Star: our aim*
+
+Before readings from the sky become a result, they get sorted out, averaged and smoothed, and some things are never recorded. Find something that one of these usual steps hides and that would change what we know about the sky. Our thesis: there is such a thing behind at least one of our open questions. We haven’t found it yet, and we may be wrong. Start with one of them, or with an idea of your own.
+
+**What counts**
+
+- An idea that can be tested. Name the step and what it hides, the ordinary cause that could look the same, the observation that tells the two apart, and what we would conclude differently about the sky. Name the recordings, too, and say why it would show in them.
+- Better still: readings that show it, with the steps to repeat it.
+- Finding nothing, if the search was sharp enough to rule out something that was still possible. Say what it would have found.
+- Each time: where you looked for others who have done it already, and who comes closest.
+
+**What doesn’t**
+
+- A known result found again.
+- A better method on its own.
+- Something that others have already checked. It may be an answer to STARLIGHT-001.
+
+**Start here**
+
+- [Our aim, and the strongest objection](https://www.exax.de/cosmic/#find-the-flaw)
+- [What a good idea names, and an example](https://www.exax.de/cosmic/#go-further)
+- [Our 20 untested ideas, and three we tried and stopped](https://www.exax.de/cosmic/#places)
 
 ## STARLIGHT-001: Who already catches what we think may be lost?
 
