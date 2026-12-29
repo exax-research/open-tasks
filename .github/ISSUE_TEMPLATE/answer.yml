@@ -1,0 +1,65 @@
+name: Answer a task
+description: One task, one answer, checked by a person.
+title: "[Task ID] "
+labels: ["answer"]
+body:
+  - type: dropdown
+    id: task
+    attributes:
+      label: Which task?
+      options:
+        - MOON-001
+        - MOON-002
+        - MOON-003
+        - MOON-004
+        - PYRAMID-001
+        - PYRAMID-002
+        - PYRAMID-003
+        - STARLIGHT-001
+        - STARLIGHT-002
+    validations: { required: true }
+  - type: textarea
+    id: result
+    attributes:
+      label: The result in one or two sentences
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources, with links
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+    validations: { required: true }
+  - type: textarea
+    id: unchecked
+    attributes:
+      label: What was not checked?
+    validations: { required: true }
+  - type: input
+    id: ai
+    attributes:
+      label: Which AI helped?
+      description: Its name and version, or "none".
+    validations: { required: true }
+  - type: input
+    id: tested
+    attributes:
+      label: Which AI did you test?
+      description: Only for tasks that test an AI, such as PYRAMID-001. It must not be the AI that helped you in the same chat.
+  - type: input
+    id: name
+    attributes:
+      label: Which name may stand with it on exax.de?
+      description: Leave this empty if you don't want one there. What you write here is public.
+  - type: checkboxes
+    id: person
+    attributes:
+      label: Before you send it
+      options:
+        - label: A person has read this answer and stands behind it.
+          required: true
+        - label: It may be kept in this project and published on exax.de, under CC BY 4.0.
+          required: true

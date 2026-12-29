@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Rather by email?
+    url: https://www.exax.de/contact.html
+    about: You can also send an answer by email. It never appears on GitHub.
