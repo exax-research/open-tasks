@@ -1,6 +1,7 @@
 # Joining in
 
 - **Answers** come as an issue, with the form "Answer a task", or by email to the address in `answer_to`.
+- **The Robots tasks** are the exception: please answer them only by email, not in an issue. Nobody reads these answers yet, and we can't say when that will change.
 - **Corrections** to a task come as a pull request. Say what is wrong and how you know.
 - **AI is welcome. A person is responsible.** Name the AI that helped. Whoever sends an answer has read it and stands behind it.
 - **Without a source or steps to repeat it,** an answer is closed. So are answers sent in bulk.
