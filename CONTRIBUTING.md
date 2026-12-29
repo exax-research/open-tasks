@@ -11,5 +11,6 @@
 ## May we publish it?
 
 - **An issue** is public as soon as you open it. The form asks whether the answer may also be kept in `answers/` and published on exax.de, under CC BY 4.0.
-- **An email** stays with us. Tell us in it whether the answer may be published on exax.de. If you don't, it isn't. It never appears on GitHub.
+- **An email** stays with us. Tell us in it whether the answer may be published on exax.de. If you do, it is published under CC BY 4.0. If you don't, it isn't published. It never appears on GitHub.
 - **Your name** appears on exax.de only if you wish. If you change your mind, write to info@exax.de and it goes. The files in `answers/` name nobody. They link to the issue, where GitHub shows your account.
+- **CC BY 4.0** means: everyone may share your answer and build on it if they name the source. A licence once given can't be taken back. Work by others that you quote keeps its own terms.
