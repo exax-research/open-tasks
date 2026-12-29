@@ -8,13 +8,16 @@ body:
     attributes:
       label: Which task?
       options:
+        - MOON-005
         - MOON-001
         - MOON-002
         - MOON-003
         - MOON-004
+        - PYRAMID-004
         - PYRAMID-001
         - PYRAMID-002
         - PYRAMID-003
+        - STARLIGHT-003
         - STARLIGHT-001
         - STARLIGHT-002
     validations: { required: true }
