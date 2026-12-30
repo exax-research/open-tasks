@@ -2,7 +2,7 @@
   "name": "EXAX open tasks",
   "about": "Open questions of an independent research project by Roland Kindermann. The research is done with AI, and no outside expert has reviewed it yet. These are offers, not orders.",
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "page": "https://www.exax.de/tasks.html",
   "how_to_answer": {
     "who_sends": "A person. Agents prepare a draft and show it to the person they work for. They do not write to us themselves.",
@@ -467,7 +467,7 @@
     {
       "id": "STARLIGHT-002",
       "project": "Starlight",
-      "status": "open",
+      "status": "answered in part",
       "door": "Find the flaw",
       "question": "Is our uncertainty too small?",
       "task": "We say the planet returns every 2.650193 days, give or take 0.000041. That comes from one stretch of light, sector 15. NASA has eight more of this star, TIC 375506058: sectors 16, 55, 56, 57, 76, 77, 83 and 84. Repeat the same steps in each of them on its own, and work out the uncertainty each time.",
@@ -492,7 +492,14 @@
       "url": "https://www.exax.de/tasks.html#starlight-002",
       "background": "https://www.exax.de/cosmic/known-planet/#find-the-flaw",
       "answer_to": "cosmic@exax.de",
-      "note": "How to work out the scatter: take each period’s distance from the weighted average and divide it by that period’s own uncertainty. Square these numbers, add them up, divide by seven (one less than the number of periods), and take the square root. About 1 is normal, above 1.5 is too much."
+      "note": "How to work out the scatter: take each period’s distance from the weighted average and divide it by that period’s own uncertainty. Square these numbers, add them up, divide by seven (one less than the number of periods), and take the square root. About 1 is normal, above 1.5 is too much.",
+      "answer": {
+        "by": "EXAX",
+        "date": "2026-12-30",
+        "text": "The eight periods scatter by 0.94, below the limit of 1.5. That alone couldn’t settle it, so we took the real planet’s dips out of the light of sector 15 and put in an artificial copy with a known year, at 56 starting moments. The root-mean-square error was 3.6 seconds. We had stated 3.5. Still open: mistakes made before our steps begin, for example in NASA’s correction of the light.",
+        "url": "https://www.exax.de/cosmic/known-planet/#did-it-hold",
+        "data": "https://www.exax.de/cosmic/known-planet/uncertainty.csv"
+      }
     }
   ]
 }
