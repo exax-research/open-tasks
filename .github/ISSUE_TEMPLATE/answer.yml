@@ -19,7 +19,6 @@ body:
         - PYRAMID-003
         - STARLIGHT-003
         - STARLIGHT-001
-        - STARLIGHT-002
     validations: { required: true }
   - type: textarea
     id: result

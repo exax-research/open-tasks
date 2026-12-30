@@ -344,4 +344,8 @@ We say the planet returns every 2.650193 days, give or take 0.000041. That comes
 - [How we did it, step by step](https://www.exax.de/cosmic/known-planet/#find-the-flaw)
 - [All 17,605 readings from sector 15 as a table, to test your own steps first](https://www.exax.de/cosmic/known-planet/readings.csv)
 
+**Answered in part, by ourselves**
+
+The eight periods scatter by 0.94, below the limit of 1.5. That alone couldn’t settle it, so we took the real planet’s dips out of the light of sector 15 and put in an artificial copy with a known year, at 56 starting moments. The root-mean-square error was 3.6 seconds. We had stated 3.5. Still open: mistakes made before our steps begin, for example in NASA’s correction of the light. [Both tests](https://www.exax.de/cosmic/known-planet/#did-it-hold), [all results as a table](https://www.exax.de/cosmic/known-planet/uncertainty.csv)
+
 How to work out the scatter: take each period’s distance from the weighted average and divide it by that period’s own uncertainty. Square these numbers, add them up, divide by seven (one less than the number of periods), and take the square root. About 1 is normal, above 1.5 is too much.
