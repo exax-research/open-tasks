@@ -3,6 +3,9 @@ description: One task, one answer, checked by a person.
 title: "[Task ID] "
 labels: ["answer"]
 body:
+  - type: markdown
+    attributes:
+      value: "What you write here is public. How I handle your data: [privacy policy, section 5](https://www.exax.de/privacy.html#privacy-links)."
   - type: dropdown
     id: task
     attributes:
